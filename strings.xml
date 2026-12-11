@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Abhay AI</string>
+    <string name="wake_channel_name">Abhay AI Background Listener</string>
+    <string name="wake_notif_title">Abhay AI is ready</string>
+    <string name="wake_notif_text">Say "Hello Bro" to open Abhay AI</string>
+</resources>
